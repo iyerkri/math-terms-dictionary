@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.tsv text whitespace=-blank-at-eol
+*.dic text linguist-generated=true
+permissive/* linguist-generated=true
+words.txt linguist-generated=true

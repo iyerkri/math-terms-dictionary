@@ -1,0 +1,77 @@
+ordinary_word	technical_word	edit	ordinary_papers	technical_papers	ratio	meets_threshold	flagged_in_standard
+number	nimber	nearby key	33071	3	11023.67	yes	yes
+binary	binar	deletion	5439	1	5439.00	yes	yes
+numbers	nimbers	nearby key	9799	2	4899.50	yes	yes
+called	callee	nearby key	18301	9	2033.44	yes	yes
+close	cloze	nearby key	6441	5	1288.20	yes	yes
+nodes	noded	nearby key	3649	3	1216.33	yes	yes
+subject	subjet	deletion	4992	5	998.40	yes	yes
+complexity	complexify	nearby key	10315	13	793.46	yes	yes
+embedded	embedder	nearby key	3040	4	760.00	yes	yes
+let	ket	nearby key	19543	33	592.21	yes	yes
+randomized	randomizer	nearby key	2782	5	556.40	yes	yes
+correlations	corelations	deletion	1584	3	528.00	yes	yes
+boundaries	boundaried	nearby key	1923	4	480.75	no	no
+none	nome	nearby key	1655	4	413.75	no	no
+reduction	reductio	deletion	6723	18	373.50	no	no
+localized	localizer	nearby key	1082	3	360.67	no	no
+complexities	complexifies	nearby key	702	2	351.00	no	no
+key	ket	nearby key	11015	33	333.79	no	yes
+conformal	coformal	deletion	1638	5	327.60	no	no
+subjects	subjets	deletion	832	3	277.33	no	no
+diagram	digram	deletion	2037	8	254.62	no	no
+minus	monus	nearby key	748	3	249.33	no	no
+since	sinc	deletion	14367	60	239.45	no	no
+differences	differenced	nearby key	3804	21	181.14	no	no
+true	trie	nearby key	8860	50	177.20	no	no
+inserted	inserter	nearby key	337	2	168.50	no	no
+partitioned	partitioner	nearby key	1132	7	161.71	no	no
+unified	unifier	nearby key	2835	19	149.21	no	no
+convexity	convexify	nearby key	2110	17	124.12	no	no
+decoding	recoding	nearby key	545	5	109.00	no	no
+total	toral	nearby key	8662	83	104.36	no	no
+distinguished	distinguisher	nearby key	1196	12	99.67	no	no
+home	nome	nearby key	390	4	97.50	no	no
+simplest	simples	deletion	1624	19	85.47	no	no
+represented	representer	nearby key	5231	67	78.07	no	no
+categorical	categorial	deletion	1652	23	71.83	no	no
+realized	realizer	nearby key	1783	28	63.68	no	no
+proved	prover	nearby key	11715	196	59.77	no	no
+parametric	parametrix	nearby key	3872	73	53.04	no	no
+simplex	simples	nearby key	909	19	47.84	no	no
+sparsity	sparsify	nearby key	2141	50	42.82	no	no
+lets	kets	nearby key	332	9	36.89	no	no
+ensembles	ensembled	nearby key	656	20	32.80	no	no
+bands	bads	deletion	382	13	29.38	no	no
+keys	kets	nearby key	249	9	27.67	no	no
+dependencies	dependences	deletion	1265	46	27.50	no	no
+alteration	lateration	transposition	75	3	25.00	no	no
+imputed	imputer	nearby key	112	5	22.40	no	no
+kept	ket	deletion	705	33	21.36	no	yes
+parameterized	parameterizes	nearby key	2135	102	20.93	no	no
+met	ket	nearby key	689	33	20.88	no	yes
+conformal	conormal	deletion	1638	90	18.20	no	no
+subsumes	subsums	deletion	272	15	18.13	no	no
+conform	conorm	deletion	138	9	15.33	no	no
+tries	trie	deletion	659	50	13.18	no	no
+bars	bads	nearby key	168	13	12.92	no	no
+conforms	conorms	deletion	89	7	12.71	no	no
+tried	trie	deletion	431	50	8.62	no	no
+net	nef	nearby key	1238	187	6.62	no	no
+intertwined	intertwiner	nearby key	127	20	6.35	no	no
+collinear	colinear	deletion	203	35	5.80	no	no
+condense	codense	deletion	34	7	4.86	no	no
+regularized	regularizer	nearby key	1958	425	4.61	no	no
+parity	arity	deletion	922	300	3.07	no	no
+brand	brane	nearby key	118	42	2.81	no	no
+strides	strided	nearby key	47	18	2.61	no	no
+polyhedral	polyhedra	deletion	669	280	2.39	no	no
+radically	adically	deletion	113	59	1.92	no	no
+recommended	recommender	nearby key	434	229	1.90	no	no
+parameterized	parametrized	deletion	2135	1210	1.76	no	no
+parameterize	parametrize	deletion	315	233	1.35	no	no
+parameterization	parametrization	deletion	691	698	0.99	no	no
+telescoped	telescoper	nearby key	2	3	0.67	no	no
+brands	branes	nearby key	32	50	0.64	no	no
+evaluative	valuative	deletion	19	36	0.53	no	no
+rarity	arity	deletion	46	300	0.15	no	no

@@ -1,0 +1,13 @@
+ordinary_word	technical_word	edit	ordinary_papers	technical_papers	ratio	meets_threshold	flagged_in_standard
+number	nimber	nearby key	33071	3	11023.67	yes	yes
+binary	binar	deletion	5439	1	5439.00	yes	yes
+numbers	nimbers	nearby key	9799	2	4899.50	yes	yes
+called	callee	nearby key	18301	9	2033.44	yes	yes
+close	cloze	nearby key	6441	5	1288.20	yes	yes
+nodes	noded	nearby key	3649	3	1216.33	yes	yes
+subject	subjet	deletion	4992	5	998.40	yes	yes
+complexity	complexify	nearby key	10315	13	793.46	yes	yes
+embedded	embedder	nearby key	3040	4	760.00	yes	yes
+let	ket	nearby key	19543	33	592.21	yes	yes
+randomized	randomizer	nearby key	2782	5	556.40	yes	yes
+correlations	corelations	deletion	1584	3	528.00	yes	yes

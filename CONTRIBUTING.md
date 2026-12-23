@@ -1,0 +1,32 @@
+# Contributing
+
+A [GitHub issue](https://github.com/iyerkri/math-terms-dictionary/issues) is enough to suggest a change.
+
+- For an addition, give the exact spelling, a short example and links to independent papers. For a name, identify the technical expression in each paper. An author credit alone does not qualify.
+- For a regular inflection, identify the supporting spelling. One paper must use the proposed form and at least three must use its supporting form. Avoid chains of exceptions.
+- For a typo that slips through, give both words and the dictionary profile. Check whether the English dictionary already accepts the typo.
+- Use freely shareable examples. Omit unpublished manuscripts, personal word lists and copied passages.
+
+## Validate the supplied files
+
+From the repository root, run the following. Python 3.9 or newer is sufficient for the first two commands. The builder works offline and uses the standard library.
+
+~~~sh
+python3 build.py
+python3 build.py --out rebuilt
+python3 tests/check-profiles.py
+sh tests/check-jinx.sh
+~~~
+
+The first command checks the evidence and compares the generated files with the checked-in files byte for byte. The second creates a new directory and refuses to overwrite one that already exists. The profile test needs Hunspell and en_US. The optional Jinx test uses a temporary Emacs configuration, Enchant with the Hunspell provider and an installed Jinx package. Set JINX_DIR to the package directory if discovery fails. The test checks both profiles, possessives, typo controls and a project-local exception.
+
+## Prepare a change
+
+1. Update [terms.tsv](terms.tsv) and [evidence/papers.tsv](evidence/papers.tsv). Reuse an existing paper ID where possible. Assign the same work group to records for different versions of one paper. Reference a record as its paper ID followed by /title, /abstract or /body, according to the section that contains the spelling.
+2. For a lowercase spelling, update [evidence/keyboard-counts.tsv](evidence/keyboard-counts.tsv) with its case-insensitive document count in the screening corpus. Leave the prose-sample count blank for words outside that English sample. If you lack the corpus or a verified count, file an issue with the paper references.
+3. Generate a new output directory with **python3 build.py --out rebuilt**. Inspect its files before replacing the corresponding files in the repository. The outputs are the two Hunspell pairs, words.txt, warnings.tsv and evidence/keyboard-pairs.tsv.
+4. Run the validation commands again, choosing a fresh output directory or skipping the second command. Include the evidence and regenerated outputs together.
+
+The build checks recorded counts, reference groups, spelling flags and the keyboard rule. The contributor and reviewer check technical meaning and grammar.
+
+Please submit only work you have the right to contribute.

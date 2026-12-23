@@ -38,3 +38,14 @@ To change an LTeX+ warning exception, edit [evidence/ltex-phrases.tsv](evidence/
 The build checks recorded counts, reference groups, spelling flags and the keyboard rule. The contributor and reviewer check technical meaning and grammar.
 
 Please submit only work you have the right to contribute. Contributions follow the [project licensing terms](LICENSE.md), with CC BY 4.0 for the data and MIT for the code and documentation.
+
+## Prepare release archives
+
+Run the profile tests above and [recheck coverage](benchmarks/README.md) before updating the published numbers. To package a release such as v1.0.0, use a new output directory.
+
+~~~sh
+python3 tools/release.py v1.0.0 --out build/v1.0.0
+(cd build/v1.0.0 && sha256sum -c SHA256SUMS)
+~~~
+
+The script validates the checked-in files and builds separate ZIPs for Hunspell, CSpell, LTeX+ and plain text. Each includes instructions and license notices. The version determines the filenames and documentation links. Creating archives is local. Publish the ZIPs and `SHA256SUMS` together with the matching Git tag when ready.

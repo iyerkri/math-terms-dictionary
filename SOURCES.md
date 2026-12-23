@@ -45,3 +45,11 @@ A technical spelling gets /W if any pair reaches a ratio of 500 or greater, calc
 The same warning set supplies CSpell’s `flagWords` for Standard and determines which words to omit from the Standard plain-text list. The Permissive CSpell profile reads the complete `words.txt` list. Standard imports that profile and adds the warnings.
 
 In 385,754 simulated lowercase edits, Permissive accepted 76 pairs that US English flagged. Standard accepted 61. The 12 warning words cover 15 pairs because *ket* can arise from four different source words. The [full table](evidence/keyboard-pairs.tsv) distinguishes pairs that trigger a warning from others caught by the same flag. These unweighted simulations illustrate the trade-off. Actual typing errors depend on the writer and keyboard.
+
+## LTeX+ phrases
+
+The [15 phrase exceptions](evidence/ltex-phrases.tsv) show specific uses of the 12 warning spellings. Each row links to a paper illustrating the expression. For example, see [Bertram](https://arxiv.org/html/2501.04412v2) for *nimber addition* and *nimber multiplication*. The exceptions add no new standalone spellings. We omitted *nimber theory* because it could hide a typo for *number theory*.
+
+Standard adds these expressions to [the 8,710-word list](words-standard.txt). Contextual removes the 2,150 standalone names and uses their examples in [terms.tsv](terms.tsv). The examples give 1,990 distinct expressions. Including variants with straight or curly apostrophes and replacing en dashes with single or double hyphens yields 3,504 distinct strings. This leaves 6,560 individual words and 3,519 phrases. No new plural or possessive forms are inferred.
+
+The paper threshold applies to the original spelling. The exact expressions illustrate usage and need not each occur in three papers. The [LTeX+ guide](ltex/README.md) describes how other dictionaries and punctuation can affect the result.

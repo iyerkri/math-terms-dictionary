@@ -4,3 +4,4 @@
 permissive/* linguist-generated=true
 words.txt linguist-generated=true
 words-standard.txt linguist-generated=true
+ltex/*.txt linguist-generated=true

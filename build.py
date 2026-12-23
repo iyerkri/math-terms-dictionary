@@ -6,6 +6,7 @@ import argparse
 import csv
 import io
 import json
+import re
 import unicodedata
 
 ROOT = Path(__file__).resolve().parent
@@ -96,6 +97,44 @@ def warning_policy(entries):
     return warn, report(triggers), report(pairs)
 
 
+def ltex_profiles(entries, warn):
+    """Only grant exceptions for full expressions containing a screened spelling."""
+    phrases = set()
+    for row in read("evidence/ltex-phrases.tsv"):
+        word, phrase = row["warning_word"], row["phrase"]
+        require(word in warn, "No active spelling warning for " + word)
+        require(phrase not in phrases and " " in phrase and
+                phrase == " ".join(phrase.split()) and
+                unicodedata.normalize("NFC", phrase) == phrase and
+                all(c.isalpha() or c in " -’'" for c in phrase) and
+                phrase[0].isalpha() and phrase[-1].isalpha() and
+                word in re.findall(r"[^\W\d_]+", phrase),
+                "Invalid LTeX+ phrase for " + word + ": " + phrase)
+        require(row["source"].startswith("https://"), "Missing source for " + phrase)
+        phrases.add(phrase)
+
+    names = {w for w, row in entries.items() if row["basis"] == "technical"}
+    examples = set()
+    for name in names:
+        example = entries[name]["example"]
+        require(" " in example and example == " ".join(example.split()) and
+                example[0].isalpha() and name in re.findall(r"[^\W\d_]+", example),
+                "Expected an expression containing " + name)
+        # Preserve existing hyphens. Offer the common typed forms of an en dash.
+        for dash in ("–", "-", "--"):
+            term = example.replace("–", dash)
+            examples.update((term, term.replace("’", "'"), term.replace("'", "’")))
+
+    def render(items):
+        return "".join(t + "\n" for t in sorted(items, key=lambda t: (t.casefold(), t)))
+
+    standard = (set(entries) - warn) | phrases
+    return {
+        "ltex/standard.txt": render(standard),
+        "ltex/contextual.txt": render((standard - names) | examples),
+    }
+
+
 def build():
     papers = {row["paper_id"]: row for row in read("evidence/papers.tsv")}
     records = list(read("terms.tsv"))
@@ -161,6 +200,7 @@ def build():
         "evidence/keyboard-pairs.tsv": pairs,
         "words.txt": "\n".join(words) + "\n",
         "words-standard.txt": "".join(w + "\n" for w in words if w not in warn),
+        **ltex_profiles(entries, warn),
         "cspell/permissive.json": json.dumps(permissive, indent=2) + "\n",
         "cspell/standard.json": json.dumps(standard, indent=2) + "\n",
     }

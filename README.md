@@ -1,6 +1,6 @@
 # Math Terms Dictionary
 
-An English spelling supplement for **Hunspell**, **Enchant**, **Emacs Jinx** and **CSpell**, also available as **plain text**. It adds 8,722 spellings from mathematics, statistics, operations research, economics and theoretical computer science.
+An English spelling supplement for **Hunspell**, **Enchant**, **Emacs Jinx**, **CSpell** and **LTeX+**, also available as **plain text**. It adds 8,722 spellings from mathematics, statistics, operations research, economics and theoretical computer science.
 
 [Data under CC BY 4.0 · Code under MIT](LICENSE.md)
 
@@ -12,9 +12,10 @@ Keep your usual English dictionary active. With this supplement, *monotonicity*,
 |---|---|---|
 | [Hunspell](#hunspell) and [Emacs Jinx](#emacs-with-jinx-on-linux) | [en_MATH.dic](en_MATH.dic) + [en_MATH.aff](en_MATH.aff) | [en_MATH.dic](permissive/en_MATH.dic) + [en_MATH.aff](permissive/en_MATH.aff) |
 | [CSpell](#cspell) | [standard.json](cspell/standard.json) | [permissive.json](cspell/permissive.json) |
+| [LTeX+](#ltex) | [standard.txt](ltex/standard.txt) | [words.txt](words.txt) |
 | [Plain text](#plain-text) | [words-standard.txt](words-standard.txt) · 8,710 spellings | [words.txt](words.txt) · 8,722 spellings |
 
-Start with **Standard** for general academic writing. It flags [12 technical words](warnings.tsv) that are easy to type by mistake. For example, *nimber* is a valid term in combinatorial game theory, but you may have meant *number*. **Permissive** accepts all 8,722 spellings. Neither profile replaces text automatically.
+Start with **Standard** for general academic writing. It leaves [12 technical words](warnings.tsv) out of the standalone list because they are easy to type by mistake. Hunspell and CSpell flag these spellings. With plain text or LTeX+, the underlying checker may already accept them. For example, *nimber* is a valid term in combinatorial game theory, but you may have meant *number*. **Permissive** accepts all 8,722 spellings. Neither profile replaces text automatically.
 
 [Download the ZIP](https://github.com/iyerkri/math-terms-dictionary/archive/refs/heads/main.zip) and extract it, or clone the repository.
 
@@ -50,6 +51,12 @@ printf '%s\n' number nimber monotonicity monotonicitty | cspell --words-only std
 ~~~
 
 Standard reports *nimber* and *monotonicitty*. Permissive reports only *monotonicitty*. CSpell uses its own capitalization rules and honors project settings.
+
+## LTeX+
+
+With language server 19.0.0 or later, **Standard** accepts *nimber addition* while leaving *the nimber of servers* for the spell checker. A third profile, [Contextual](ltex/contextual.txt), also limits names to selected expressions such as *Vickrey auction*. **Permissive** accepts the full vocabulary as individual words.
+
+[Set up LTeX+ in VS Code or Emacs](ltex/README.md) and try the sample sentences. Load one profile at a time.
 
 ## Hunspell
 
@@ -114,7 +121,7 @@ If the file already exists, merge the setting with your existing entries. Reopen
 | Names in technical expressions | 2,150 | Technical use in three distinct papers, such as *Lipschitz condition* |
 | Regular inflections | 569 | One or two papers for the exact form and at least three for another inflection of the same word |
 
-For example, *covariograms* qualifies with one paper because *covariogram* appears in five. A derived noun or adjective needs three papers of its own. Once a name enters a spelling dictionary, the checker accepts it outside the expression too.
+For example, *covariograms* qualifies with one paper because *covariogram* appears in five. A derived noun or adjective needs three papers of its own. Profiles that list names as individual words accept them outside the expression too. The LTeX+ Contextual profile lists expressions instead.
 
 See [sources and methods](SOURCES.md) for the corpus, screening rules and limitations. The [evidence table](terms.tsv) gives counts and sample references.
 
@@ -130,6 +137,6 @@ This dictionary was developed with extensive assistance from OpenAI’s ChatGPT,
 
 ## Licensing
 
-The dictionary data, including Hunspell, CSpell and plain-text versions, are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The build script, tests and software documentation use the [MIT License](LICENSES/MIT.txt).
+The dictionary data, including Hunspell, CSpell, LTeX+ and plain-text versions, are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The build script, tests and software documentation use the [MIT License](LICENSES/MIT.txt).
 
 See [licensing and suggested credit](LICENSE.md) for attribution and scope.

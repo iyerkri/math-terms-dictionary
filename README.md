@@ -124,6 +124,10 @@ See [sources and methods](SOURCES.md) for the corpus, screening rules and limita
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for build instructions and tests. No build step is needed to use the supplied dictionaries.
 
+## Acknowledgments
+
+This dictionary was developed with extensive assistance from OpenAI’s ChatGPT, including corpus mining, terminology screening, software development, testing, and documentation. Special thanks to GPT-6.3 Astra.
+
 ## Licensing
 
 The dictionary data, including Hunspell, CSpell and plain-text versions, are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The build script, tests and software documentation use the [MIT License](LICENSES/MIT.txt).

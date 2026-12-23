@@ -2,7 +2,7 @@
 
 An English spelling supplement for **Hunspell**, **Enchant**, **Emacs Jinx**, **CSpell** and **LTeX+**, also available as **plain text**. It adds 8,722 spellings from mathematics, statistics, operations research, economics and theoretical computer science.
 
-[Data under CC BY 4.0 · Code under MIT](LICENSE.md)
+[Data under CC BY 4.0 · Code under MIT](LICENSE.md) · [Coverage benchmark](#coverage-benchmark)
 
 Keep your usual English dictionary active. With this supplement, *monotonicity*, *submodularity* and *heteroskedasticity* pass the spell checker. The typo *monotonicitty* still gets an underline.
 
@@ -112,6 +112,19 @@ If you use *nimber* deliberately, run **M-x jinx-correct** on it and select the 
 ~~~
 
 If the file already exists, merge the setting with your existing entries. Reopen the buffer to load the project settings.
+
+## Coverage benchmark
+
+We tested the titles and abstracts of **1,350 arXiv papers** from October 2026, held out from dictionary selection. The sample spans mathematics (1,173 papers), statistics (142) and economics (35). Each repeated occurrence counts separately.
+
+| Spell checker | Warnings before | With Standard | Reduction |
+|---|---:|---:|---:|
+| Hunspell en_US | 9,220 | 2,763 | **70.0%** |
+| CSpell en-US with scientific and mathematics dictionaries | 6,285 | 1,670 | **73.4%** |
+
+For example, adding Standard cleared all 32 Hunspell warnings for *monotonicity*. Fewer warnings can also mean missed typos. All configurations still flagged *monotonicitty*, *submodularitty* and *autoencodder* in a separate check.
+
+On the dictionary’s own 8,710 Standard spellings, CSpell with the scientific package flagged 7,247 (83.2%) before adding the supplement and none afterward. [See the methods, versions and reproduction steps](benchmarks/README.md) or [check which typos the dictionary can hide](SOURCES.md#warnings-for-plausible-typos).
 
 ## How words qualify
 

@@ -1,0 +1,9 @@
+{
+  "name": "math-terms-coverage",
+  "private": true,
+  "description": "Optional CSpell benchmark dependencies",
+  "dependencies": {
+    "@cspell/dict-scientific-terms-us": "3.1.3",
+    "cspell": "10.7.0"
+  }
+}

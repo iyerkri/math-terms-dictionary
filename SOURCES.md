@@ -42,4 +42,6 @@ The builder compares the resulting spellings with the dictionary. For each match
 
 A technical spelling gets /W if any pair reaches a ratio of 500 or greater, calculated before rounding. Both profiles declare WARN W. Standard also specifies FORBIDWARN. See the [Hunspell affix manual](https://github.com/hunspell/hunspell/blob/master/man/hunspell.5) and [Jinx documentation](https://github.com/minad/jinx).
 
+The same warning set supplies CSpell’s `flagWords` for Standard and determines which words to omit from the Standard plain-text list. The Permissive CSpell profile reads the complete `words.txt` list. Standard imports that profile and adds the warnings.
+
 In 385,754 simulated lowercase edits, Permissive accepted 76 pairs that US English flagged. Standard accepted 61. The 12 warning words cover 15 pairs because *ket* can arise from four different source words. The [full table](evidence/keyboard-pairs.tsv) distinguishes pairs that trigger a warning from others caught by the same flag. These unweighted simulations illustrate the trade-off. Actual typing errors depend on the writer and keyboard.

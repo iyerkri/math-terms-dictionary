@@ -3,3 +3,4 @@
 *.dic text linguist-generated=true
 permissive/* linguist-generated=true
 words.txt linguist-generated=true
+words-standard.txt linguist-generated=true

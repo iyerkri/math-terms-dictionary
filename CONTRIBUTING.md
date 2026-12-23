@@ -16,17 +16,20 @@ python3 build.py
 python3 build.py --out rebuilt
 python3 tests/check-profiles.py
 sh tests/check-jinx.sh
+python3 tests/check-cspell.py
 ~~~
 
 The first command checks the evidence and compares the generated files with the checked-in files byte for byte. The second creates a new directory and refuses to overwrite one that already exists. The profile test needs Hunspell and en_US. The optional Jinx test uses a temporary Emacs configuration, Enchant with the Hunspell provider and an installed Jinx package. Set JINX_DIR to the package directory if discovery fails. The test checks both profiles, possessives, typo controls and a project-local exception.
+
+The optional CSpell test requires the `cspell` CLI on your PATH. It imports the supplied profiles from a temporary project, checks every spelling and name possessive, and verifies the plain-text lists and local exceptions. It has been tested with CSpell 10.7.0.
 
 ## Prepare a change
 
 1. Update [terms.tsv](terms.tsv) and [evidence/papers.tsv](evidence/papers.tsv). Reuse an existing paper ID where possible. Assign the same work group to records for different versions of one paper. Reference a record as its paper ID followed by /title, /abstract or /body, according to the section that contains the spelling.
 2. For a lowercase spelling, update [evidence/keyboard-counts.tsv](evidence/keyboard-counts.tsv) with its case-insensitive document count in the screening corpus. Leave the prose-sample count blank for words outside that English sample. If you lack the corpus or a verified count, file an issue with the paper references.
-3. Generate a new output directory with **python3 build.py --out rebuilt**. Inspect its files before replacing the corresponding files in the repository. The outputs are the two Hunspell pairs, words.txt, warnings.tsv and evidence/keyboard-pairs.tsv.
+3. Generate a new output directory with **python3 build.py --out rebuilt**. Inspect its files before replacing the corresponding files in the repository. The outputs are both Hunspell pairs, both JSON files in `cspell/`, `words.txt`, `words-standard.txt`, `warnings.tsv` and `evidence/keyboard-pairs.tsv`.
 4. Run the validation commands again, choosing a fresh output directory or skipping the second command. Include the evidence and regenerated outputs together.
 
 The build checks recorded counts, reference groups, spelling flags and the keyboard rule. The contributor and reviewer check technical meaning and grammar.
 
-Please submit only work you have the right to contribute.
+Please submit only work you have the right to contribute. Contributions follow the [project licensing terms](LICENSE.md), with CC BY 4.0 for the data and MIT for the code and documentation.

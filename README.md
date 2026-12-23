@@ -1,26 +1,59 @@
 # Math Terms Dictionary
 
-An English spelling supplement for **Hunspell**, **Enchant** and **Emacs Jinx**. It adds 8,722 spellings from mathematics, statistics, operations research, economics and theoretical computer science.
+An English spelling supplement for **Hunspell**, **Enchant**, **Emacs Jinx** and **CSpell**, also available as **plain text**. It adds 8,722 spellings from mathematics, statistics, operations research, economics and theoretical computer science.
+
+[Data under CC BY 4.0 · Code under MIT](LICENSE.md)
 
 Keep your usual English dictionary active. With this supplement, *monotonicity*, *submodularity* and *heteroskedasticity* pass the spell checker. The typo *monotonicitty* still gets an underline.
 
 ## Choose a profile
 
-| Profile | Files | What happens to *nimber*? |
+| Format | Standard | Permissive |
 |---|---|---|
-| **Standard** | [en_MATH.dic](en_MATH.dic) and [en_MATH.aff](en_MATH.aff) | Flagged for review because it is easy to mistype *number* |
-| **Permissive** | [en_MATH.dic](permissive/en_MATH.dic) and [en_MATH.aff](permissive/en_MATH.aff) in the permissive directory | Accepted, as in combinatorial game theory |
+| [Hunspell](#hunspell) and [Emacs Jinx](#emacs-with-jinx-on-linux) | [en_MATH.dic](en_MATH.dic) + [en_MATH.aff](en_MATH.aff) | [en_MATH.dic](permissive/en_MATH.dic) + [en_MATH.aff](permissive/en_MATH.aff) |
+| [CSpell](#cspell) | [standard.json](cspell/standard.json) | [permissive.json](cspell/permissive.json) |
+| [Plain text](#plain-text) | [words-standard.txt](words-standard.txt) · 8,710 spellings | [words.txt](words.txt) · 8,722 spellings |
 
-Start with **Standard** for general academic writing. It flags [12 words](warnings.tsv) and accepts the other 8,710. Both profiles use identical word lists. Only the affix file changes. Neither profile replaces text automatically.
+Start with **Standard** for general academic writing. It flags [12 technical words](warnings.tsv) that are easy to type by mistake. For example, *nimber* is a valid term in combinatorial game theory, but you may have meant *number*. **Permissive** accepts all 8,722 spellings. Neither profile replaces text automatically.
 
-## Quick start
-
-Download the repository ZIP from **Code → Download ZIP**, extract it and open a terminal in the directory containing this README. Alternatively, clone the repository.
+[Download the ZIP](https://github.com/iyerkri/math-terms-dictionary/archive/refs/heads/main.zip) and extract it, or clone the repository.
 
 ~~~sh
 git clone https://github.com/iyerkri/math-terms-dictionary.git
-cd math-terms-dictionary
 ~~~
+
+## Plain text
+
+Download [words-standard.txt](https://raw.githubusercontent.com/iyerkri/math-terms-dictionary/main/words-standard.txt) or [words.txt](https://raw.githubusercontent.com/iyerkri/math-terms-dictionary/main/words.txt) for any tool that accepts a UTF-8 word list. Each line contains one spelling with its original capitalization. There is no header, word count or affix syntax.
+
+Plain text can only add spellings. The Standard list omits the 12 warning words, so another active dictionary can still accept them.
+
+## CSpell
+
+Place the extracted or cloned folder alongside your project's `cspell.json` and name the folder `math-terms-dictionary`. If you only need CSpell, keep the `cspell/` directory with **both** JSON files and the top-level `words.txt` together in that folder.
+
+Use this project configuration, or append the path to your existing [CSpell imports](https://cspell.org/configuration/properties/#import).
+
+~~~json
+{
+  "version": "0.2",
+  "import": ["./math-terms-dictionary/cspell/standard.json"]
+}
+~~~
+
+Switch to `permissive.json` to allow all 12 warning words. To allow just *nimber* and *nimbers* for one project, keep Standard and add `"ignoreWords": ["nimber", "nimbers"]` to your project configuration.
+
+With the CSpell CLI installed, try the following from the directory containing `cspell.json`.
+
+~~~sh
+printf '%s\n' number nimber monotonicity monotonicitty | cspell --words-only stdin
+~~~
+
+Standard reports *nimber* and *monotonicitty*. Permissive reports only *monotonicitty*. CSpell uses its own capitalization rules and honors project settings.
+
+## Hunspell
+
+Open a terminal in the repository directory. Both Hunspell profiles use identical word lists. Only the affix file changes.
 
 With Hunspell and its US English dictionary installed, run this check without changing any settings.
 
@@ -83,7 +116,7 @@ If the file already exists, merge the setting with your existing entries. Reopen
 
 For example, *covariograms* qualifies with one paper because *covariogram* appears in five. A derived noun or adjective needs three papers of its own. Once a name enters a spelling dictionary, the checker accepts it outside the expression too.
 
-See [sources and methods](SOURCES.md) for the corpus, screening rules and limitations. The [evidence table](terms.tsv) gives counts and sample references. The [plain word list](words.txt) omits the Hunspell flags, so it accepts every entry when used as an allowlist.
+See [sources and methods](SOURCES.md) for the corpus, screening rules and limitations. The [evidence table](terms.tsv) gives counts and sample references.
 
 ## Report an issue or rebuild
 
@@ -93,8 +126,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for build instructions and tests. No buil
 
 ## Licensing
 
-The dictionary and project data are a private proposal pending a license choice. No public data license has been applied.
+The dictionary data, including Hunspell, CSpell and plain-text versions, are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The build script, tests and software documentation use the [MIT License](LICENSES/MIT.txt).
 
-The [MIT License](LICENSE-MIT) covers the build script, tests and software documentation.
-
-The data terms apply only to rights the contributors hold in the original selection, arrangement and annotations. Linked works remain under their own terms. No exclusive rights are claimed in individual words, names or facts.
+See [licensing and suggested credit](LICENSE.md) for attribution and scope.

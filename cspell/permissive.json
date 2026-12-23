@@ -1,0 +1,13 @@
+{
+  "version": "0.2",
+  "dictionaryDefinitions": [
+    {
+      "name": "math-terms",
+      "path": "../words.txt",
+      "addWords": false
+    }
+  ],
+  "dictionaries": [
+    "math-terms"
+  ]
+}

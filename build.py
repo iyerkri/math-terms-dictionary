@@ -5,6 +5,7 @@ from pathlib import Path
 import argparse
 import csv
 import io
+import json
 import unicodedata
 
 ROOT = Path(__file__).resolve().parent
@@ -138,6 +139,19 @@ def build():
     dictionary = "\n".join(lines) + "\n"
     base_aff = "SET UTF-8\nWARN W\n"
     suffixes = "SFX P N 2\nSFX P 0 's .\nSFX P 0 ’s .\n"
+    # Keep the spelling list in one place. Standard adds the same warnings as Hunspell.
+    permissive = {
+        "version": "0.2",
+        "dictionaryDefinitions": [
+            {"name": "math-terms", "path": "../words.txt", "addWords": False}
+        ],
+        "dictionaries": ["math-terms"],
+    }
+    standard = {
+        "version": "0.2",
+        "import": ["./permissive.json"],
+        "flagWords": sorted(warn),
+    }
     return {
         "en_MATH.dic": dictionary,
         "en_MATH.aff": base_aff + "FORBIDWARN\n" + suffixes,
@@ -145,7 +159,10 @@ def build():
         "permissive/en_MATH.aff": base_aff + suffixes,
         "warnings.tsv": warning_list,
         "evidence/keyboard-pairs.tsv": pairs,
-        "words.txt": "\n".join(words) + "\n"
+        "words.txt": "\n".join(words) + "\n",
+        "words-standard.txt": "".join(w + "\n" for w in words if w not in warn),
+        "cspell/permissive.json": json.dumps(permissive, indent=2) + "\n",
+        "cspell/standard.json": json.dumps(standard, indent=2) + "\n",
     }
 
 

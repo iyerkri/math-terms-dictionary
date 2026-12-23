@@ -1,0 +1,20 @@
+{
+  "version": "0.2",
+  "import": [
+    "./permissive.json"
+  ],
+  "flagWords": [
+    "binar",
+    "callee",
+    "cloze",
+    "complexify",
+    "corelations",
+    "embedder",
+    "ket",
+    "nimber",
+    "nimbers",
+    "noded",
+    "randomizer",
+    "subjet"
+  ]
+}

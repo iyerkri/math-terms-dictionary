@@ -1,6 +1,6 @@
 # Math Terms Dictionary
 
-An English spelling supplement for **Hunspell**, **Enchant**, **Emacs Jinx**, **CSpell** and **LTeX+**, also available as **plain text**. It adds 8,722 spellings from mathematics, statistics, operations research, economics and theoretical computer science.
+An English spelling supplement for **Hunspell**, **Enchant**, **Emacs Jinx**, **CSpell** and **LTeX+**, also available as **plain text**. It adds 8,721 spellings from mathematics, statistics, operations research, economics and theoretical computer science.
 
 [Data under CC BY 4.0 · Code under MIT](LICENSE.md) · [Coverage benchmark](#coverage-benchmark)
 
@@ -13,9 +13,9 @@ Keep your usual English dictionary active. With this supplement, *monotonicity*,
 | [Hunspell](#hunspell) and [Emacs Jinx](#emacs-with-jinx-on-linux) | [en_MATH.dic](en_MATH.dic) + [en_MATH.aff](en_MATH.aff) | [en_MATH.dic](permissive/en_MATH.dic) + [en_MATH.aff](permissive/en_MATH.aff) |
 | [CSpell](#cspell) | [standard.json](cspell/standard.json) | [permissive.json](cspell/permissive.json) |
 | [LTeX+](#ltex) | [standard.txt](ltex/standard.txt) | [words.txt](words.txt) |
-| [Plain text](#plain-text) | [words-standard.txt](words-standard.txt) · 8,710 spellings | [words.txt](words.txt) · 8,722 spellings |
+| [Plain text](#plain-text) | [words-standard.txt](words-standard.txt) · 8,709 spellings | [words.txt](words.txt) · 8,721 spellings |
 
-Start with **Standard** for general academic writing. It leaves [12 technical words](warnings.tsv) out of the standalone list because they are easy to type by mistake. Hunspell and CSpell flag these spellings. With plain text or LTeX+, the underlying checker may already accept them. For example, *nimber* is a valid term in combinatorial game theory, but you may have meant *number*. **Permissive** accepts all 8,722 spellings. Neither profile replaces text automatically.
+Start with **Standard** for general academic writing. It leaves [12 technical words](warnings.tsv) out of the standalone list because they are easy to type by mistake. Hunspell and CSpell flag these spellings. With plain text or LTeX+, the underlying checker may already accept them. For example, *nimber* is a valid term in combinatorial game theory, but you may have meant *number*. **Permissive** accepts all 8,721 spellings. Neither profile replaces text automatically.
 
 [Download the ZIP](https://github.com/iyerkri/math-terms-dictionary/archive/refs/heads/main.zip) and extract it, or clone the repository.
 
@@ -122,17 +122,17 @@ We tested the titles and abstracts of **1,350 arXiv papers** from October 2026, 
 | Hunspell en_US | 9,220 | 2,763 | **70.0%** |
 | CSpell en-US with scientific and mathematics dictionaries | 6,285 | 1,670 | **73.4%** |
 
-For example, adding Standard cleared all 32 Hunspell warnings for *monotonicity*. Fewer warnings can also mean missed typos. All configurations still flagged *monotonicitty*, *submodularitty* and *autoencodder* in a separate check.
+For example, adding Standard cleared all 32 Hunspell warnings for *monotonicity*. Fewer warnings can also mean missed typos. All configurations still flagged *monotonicitty*, *submodularitty* and *autoencodder* in a separate check. A [warning quality audit](benchmarks/audit-v1.0.0/README.md) examined 120 sampled eliminated and 120 remaining warnings; no apparent typo was identified among the eliminated examples. This is an exploratory, partially human-reviewed sample, not a typo-detection-rate estimate.
 
-On the dictionary’s own 8,710 Standard spellings, CSpell with the scientific package flagged 7,247 (83.2%) before adding the supplement and none afterward. [See the methods, versions and reproduction steps](benchmarks/README.md) or [check which typos the dictionary can hide](SOURCES.md#warnings-for-plausible-typos).
+On the dictionary’s own 8,709 Standard spellings, CSpell with the scientific package flagged 7,246 (83.2%) before adding the supplement and none afterward. [See the methods, versions and reproduction steps](benchmarks/README.md) or [check which typos the dictionary can hide](SOURCES.md#warnings-for-plausible-typos).
 
 ## How words qualify
 
 | Type | Spellings | Evidence |
 |---|---:|---|
-| Terms, derivatives and spelling variants | 6,003 | Three distinct papers for that spelling |
+| Terms, derivatives and spelling variants | 6,001 | Three distinct papers for that spelling |
 | Names in technical expressions | 2,150 | Technical use in three distinct papers, such as *Lipschitz condition* |
-| Regular inflections | 569 | One or two papers for the exact form and at least three for another inflection of the same word |
+| Regular inflections | 570 | One or two papers for the exact form and at least three for another inflection of the same word |
 
 For example, *covariograms* qualifies with one paper because *covariogram* appears in five. A derived noun or adjective needs three papers of its own. Profiles that list names as individual words accept them outside the expression too. The LTeX+ Contextual profile lists expressions instead.
 

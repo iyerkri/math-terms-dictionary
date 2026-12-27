@@ -1,0 +1,6 @@
+word	previous_reported_works	previous_refs	eligible_works	disposition	supporting_form	verified_refs	reason
+digram	8	p008003/abstract;p171203/body;p172290/body	0	remove			All eight matched works use digram as an apparent misspelling of diagram. A legitimate compression sense is not attested by the frozen sample.
+nome	4	p017131/abstract;p174951/body;p176464/body	3	direct		p017131/abstract;p176464/body;p178700/body	Three distinct mathematical works use elliptic nome; one Portuguese occurrence does not qualify.
+simples	19	p001622/title;p085963/title;p043209/abstract	13	direct		p085963/title;p043209/abstract;p070384/abstract	Thirteen works use simples for simple mathematical objects. Exclude one French title and five apparent errors.
+subjet	5	p172331/body;p177334/body;p174056/body	3	direct		p172331/body;p174279/body;p177334/body	Three distinct works use subjet in viscosity solutions; two particle-physics uses do not qualify.
+subjets	3	p172331/body;p174056/body;p178970/body	1	regular	subjet	p172331/body	One independent mathematical work uses the plural. Retain under the existing regular-inflection rule, supported by the verified singular subjet.

@@ -1,0 +1,241 @@
+sample_id	engine	outcome	stratum	paper_id	category	section	token_index	token	population	sample_size	label	reason
+001	cspell	eliminated	econ	2610.01464	econ.EM	abstract	17	undercoverage	26	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+002	cspell	eliminated	econ	2610.01935	econ.EM	abstract	18	estimands	26	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+003	cspell	eliminated	econ	2610.02944	econ.EM	abstract	28	nonregularity	26	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+004	cspell	eliminated	econ	2610.03814	econ.TH	abstract	84	superpolynomially	26	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+005	cspell	eliminated	econ	2610.03849	econ.GN	abstract	72	comovement	26	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+006	cspell	eliminated	econ	2610.04182	econ.GN	abstract	128	reweight	26	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+007	cspell	eliminated	econ	2610.04982	econ.EM	abstract	58	nonlinearly	26	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+008	cspell	eliminated	econ	2610.04982	econ.EM	abstract	186	cyclicality	26	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+009	cspell	eliminated	math	2610.00022	math.AC	title	6	Auslander	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+010	cspell	eliminated	math	2610.00078	math.DG	abstract	48	Hopf	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+011	cspell	eliminated	math	2610.00109	math.NT	abstract	29	Ihara	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+012	cspell	eliminated	math	2610.00112	math.PR	abstract	52	anticoncentration	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+013	cspell	eliminated	math	2610.00339	math.AP	title	3	asymptotics	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+014	cspell	eliminated	math	2610.00361	math.AG	abstract	50	Ricci	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+015	cspell	eliminated	math	2610.00909	math.CV	title	1	pluricomplex	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+016	cspell	eliminated	math	2610.00932	math.NA	abstract	126	Galerkin	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+017	cspell	eliminated	math	2610.00938	math.PR	abstract	51	Schramm	4378	40	author_name	Surname in an author citation.
+018	cspell	eliminated	math	2610.01084	math.CO	abstract	33	Turán	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+019	cspell	eliminated	math	2610.01208	math.OA	abstract	74	groupoid	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+020	cspell	eliminated	math	2610.01295	math.OC	abstract	71	Petrov	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+021	cspell	eliminated	math	2610.01354	math.AG	abstract	87	abeloid	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+022	cspell	eliminated	math	2610.01536	math.OA	abstract	82	selfadjoint	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+023	cspell	eliminated	math	2610.01607	math.OC	abstract	66	graphon	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+024	cspell	eliminated	math	2610.01711	math.CA	abstract	24	Verblunsky	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+025	cspell	eliminated	math	2610.01776	math.GT	abstract	51	Lefschetz	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+026	cspell	eliminated	math	2610.01928	math.AP	abstract	5	subquadratic	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+027	cspell	eliminated	math	2610.02064	math.PR	abstract	2	Ising	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+028	cspell	eliminated	math	2610.02261	math.GT	abstract	121	Anosov	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+029	cspell	eliminated	math	2610.02390	math.CO	abstract	58	semidegree	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+030	cspell	eliminated	math	2610.02484	math.FA	abstract	113	Bargmann	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+031	cspell	eliminated	math	2610.02519	math.DG	abstract	65	Ricci	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+032	cspell	eliminated	math	2610.02536	math.AG	abstract	13	regularizable	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+033	cspell	eliminated	math	2610.02696	math.GR	title	5	Metanilpotent	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+034	cspell	eliminated	math	2610.03037	math.AP	abstract	72	submanifold	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+035	cspell	eliminated	math	2610.03138	math.AT	abstract	90	equivariant	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+036	cspell	eliminated	math	2610.03242	math.OC	abstract	24	Riccati	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+037	cspell	eliminated	math	2610.04214	math.NT	abstract	79	coproduct	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+038	cspell	eliminated	math	2610.04603	math.AG	abstract	3	abelian	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+039	cspell	eliminated	math	2610.04733	math.OC	abstract	62	nondegeneracy	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+040	cspell	eliminated	math	2610.04965	math.AG	abstract	149	subschemes	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+041	cspell	eliminated	math	2610.05068	math.CO	abstract	86	coprime	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+042	cspell	eliminated	math	2610.05228	math.QA	abstract	112	coproducts	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+043	cspell	eliminated	math	2610.05474	math.FA	abstract	12	Simonovits	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+044	cspell	eliminated	math	2610.05890	math.FA	abstract	93	semigroup	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+045	cspell	eliminated	math	2610.05914	math.NT	abstract	61	irreducibles	4378	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+046	cspell	eliminated	math	2610.05929	math.FA	abstract	15	Brezis	4378	40	author_name	Surname in an author citation.
+047	cspell	eliminated	math	2610.05965	math.AP	abstract	10	Navier	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+048	cspell	eliminated	math	2610.05975	math.NA	abstract	108	Trefftz	4378	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+049	cspell	eliminated	stat	2610.00181	stat.ME	abstract	57	exchangeability	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+050	cspell	eliminated	stat	2610.00933	stat.ME	abstract	84	nonsmooth	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+051	cspell	eliminated	stat	2610.02041	stat.ME	abstract	48	exchangeability	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+052	cspell	eliminated	stat	2610.02538	stat.ML	abstract	22	reweighting	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+053	cspell	eliminated	stat	2610.04039	stat.ML	abstract	122	unquantized	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+054	cspell	eliminated	stat	2610.04127	stat.AP	abstract	56	reweighting	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+055	cspell	eliminated	stat	2610.04166	stat.ME	abstract	60	Bregman	211	12	technical_name	Valid named mathematical object, result, technique or established technical expression.
+056	cspell	eliminated	stat	2610.04166	stat.ME	abstract	150	asymptotics	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+057	cspell	eliminated	stat	2610.04640	stat.ML	title	0	Hypergraph	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+058	cspell	eliminated	stat	2610.05464	stat.ME	abstract	112	Horvitz	211	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+059	cspell	eliminated	stat	2610.05595	stat.ML	abstract	33	Uhlenbeck	211	12	technical_name	Valid named mathematical object, result, technique or established technical expression.
+060	cspell	eliminated	stat	2610.05595	stat.ML	abstract	49	Wasserstein	211	12	technical_name	Valid named mathematical object, result, technique or established technical expression.
+061	cspell	remaining	econ	2610.01465	econ.EM	abstract	37	Generalised	45	8	english_variant	Recognizable British English spelling; benchmark uses US English.
+062	cspell	remaining	econ	2610.01465	econ.EM	abstract	134	SHASH	45	8	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+063	cspell	remaining	econ	2610.03250	econ.GN	abstract	29	exlusively	45	8	typo	Misspelling of exclusively.
+064	cspell	remaining	econ	2610.03250	econ.GN	abstract	116	SMES	45	8	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+065	cspell	remaining	econ	2610.03791	econ.GN	abstract	21	conceptualises	45	8	english_variant	Recognizable British English spelling; benchmark uses US English.
+066	cspell	remaining	econ	2610.04015	econ.TH	abstract	3	Kotowski	45	8	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+067	cspell	remaining	econ	2610.04182	econ.GN	abstract	126	counterfactuals	45	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+068	cspell	remaining	econ	2610.04223	econ.EM	abstract	40	covariates	45	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+069	cspell	remaining	math	2610.00044	math.OC	abstract	61	IHTP	1424	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+070	cspell	remaining	math	2610.00076	math.AC	abstract	23	underrings	1424	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+071	cspell	remaining	math	2610.00109	math.NT	abstract	10	Lubotzky	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+072	cspell	remaining	math	2610.00114	math.OA	abstract	36	Wittstock	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+073	cspell	remaining	math	2610.00811	math.NA	abstract	97	IMEX	1424	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+074	cspell	remaining	math	2610.01050	math.ST	abstract	83	GGDPC	1424	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+075	cspell	remaining	math	2610.01137	math.CO	abstract	27	Celmins	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+076	cspell	remaining	math	2610.01401	math.SG	abstract	30	vorticities	1424	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+077	cspell	remaining	math	2610.01467	math.GT	abstract	7	Steger	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+078	cspell	remaining	math	2610.01546	math.OC	abstract	54	PDHG	1424	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+079	cspell	remaining	math	2610.01737	math.DG	abstract	52	Furuhata	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+080	cspell	remaining	math	2610.01783	math.AG	abstract	2	Ugaglia	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+081	cspell	remaining	math	2610.01803	math.PR	abstract	7	Matsumoto	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+082	cspell	remaining	math	2610.01837	math.NT	abstract	27	Bhargava	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+083	cspell	remaining	math	2610.01854	math.CO	abstract	143	Oxley	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+084	cspell	remaining	math	2610.02008	math.PR	abstract	60	Kikuchi	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+085	cspell	remaining	math	2610.02059	math.NA	abstract	39	Tadmor	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+086	cspell	remaining	math	2610.02285	math.CV	abstract	3	Ruscheweyh	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+087	cspell	remaining	math	2610.02642	math.LO	abstract	123	dcpos	1424	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+088	cspell	remaining	math	2610.02725	math.GN	abstract	78	Isbell	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+089	cspell	remaining	math	2610.03050	math.FA	title	1	Schäffer	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+090	cspell	remaining	math	2610.03134	math.NT	abstract	53	Gazda	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+091	cspell	remaining	math	2610.03288	math.AP	title	4	generalised	1424	40	english_variant	Recognizable British English spelling; benchmark uses US English.
+092	cspell	remaining	math	2610.03302	math.AG	abstract	33	Brecan	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+093	cspell	remaining	math	2610.03407	math.OA	abstract	37	Ricard	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+094	cspell	remaining	math	2610.03426	math.FA	abstract	28	liminf	1424	40	notation_or_parser	Literal conventional abbreviation for limit inferior; legitimate mathematical notation, not a tokenization artifact. Human reviewer was unsure which category was appropriate; retain notation label.
+095	cspell	remaining	math	2610.03499	math.NT	abstract	16	Konstantoulas	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+096	cspell	remaining	math	2610.03809	math.GM	abstract	5	Fériet	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+097	cspell	remaining	math	2610.03919	math.LO	abstract	21	Atserias	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+098	cspell	remaining	math	2610.03919	math.LO	abstract	27	Bydzovsky	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+099	cspell	remaining	math	2610.04208	math.AP	abstract	76	Perona	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+100	cspell	remaining	math	2610.04463	math.FA	abstract	10	Taibleson	1424	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+101	cspell	remaining	math	2610.04678	math.NT	abstract	0	Klurman	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+102	cspell	remaining	math	2610.04993	math.NT	abstract	6	Vukusic	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+103	cspell	remaining	math	2610.05302	math.FA	abstract	42	EITFFs	1424	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+104	cspell	remaining	math	2610.05302	math.FA	abstract	80	ECTFF	1424	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+105	cspell	remaining	math	2610.05302	math.FA	abstract	93	SUNTFs	1424	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+106	cspell	remaining	math	2610.05391	math.PR	abstract	101	Duch	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+107	cspell	remaining	math	2610.05422	math.SG	abstract	30	Weitsman	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+108	cspell	remaining	math	2610.05500	math.CA	abstract	121	Katz	1424	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+109	cspell	remaining	stat	2610.00420	stat.ML	title	2	Metanetworks	201	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+110	cspell	remaining	stat	2610.00589	stat.ME	abstract	222	behaviour	201	12	english_variant	Recognizable British English spelling; benchmark uses US English.
+111	cspell	remaining	stat	2610.03181	stat.ME	abstract	99	bloccPCA	201	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+112	cspell	remaining	stat	2610.03313	stat.ML	abstract	11	rollouts	201	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+113	cspell	remaining	stat	2610.03465	stat.ML	abstract	37	CUBV	201	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+114	cspell	remaining	stat	2610.04102	stat.ME	abstract	20	covariates	201	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+115	cspell	remaining	stat	2610.04233	stat.ME	title	4	Indecisions	201	12	technical_term	Technical use in the paper's named classification setting; human reviewer classified this occurrence as technical vocabulary. Independent eligibility not established.
+116	cspell	remaining	stat	2610.04568	stat.ML	abstract	214	CIFAR	201	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+117	cspell	remaining	stat	2610.04677	stat.ME	abstract	153	REML	201	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+118	cspell	remaining	stat	2610.04677	stat.ME	abstract	169	REML	201	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+119	cspell	remaining	stat	2610.05058	stat.ML	abstract	50	SGNS	201	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+120	cspell	remaining	stat	2610.05512	stat.ME	abstract	104	RJMCMC	201	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+121	hunspell	eliminated	econ	2610.00323	econ.TH	abstract	134	equilibria	40	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+122	hunspell	eliminated	econ	2610.01465	econ.EM	abstract	112	Diebold	40	8	technical_name	Valid named mathematical object, result, technique or established technical expression.
+123	hunspell	eliminated	econ	2610.02944	econ.EM	title	3	Nonregularity	40	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+124	hunspell	eliminated	econ	2610.03157	econ.TH	abstract	11	attractivity	40	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+125	hunspell	eliminated	econ	2610.03814	econ.TH	abstract	84	superpolynomially	40	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+126	hunspell	eliminated	econ	2610.03849	econ.GN	abstract	72	comovement	40	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+127	hunspell	eliminated	econ	2610.03895	econ.EM	abstract	9	microsimulation	40	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+128	hunspell	eliminated	econ	2610.03895	econ.EM	title	4	Microsimulation	40	8	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+129	hunspell	eliminated	math	2610.00011	math.PR	abstract	41	Schur	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+130	hunspell	eliminated	math	2610.00162	math.AP	abstract	62	Giorgi	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+131	hunspell	eliminated	math	2610.00179	math.AG	abstract	44	Witten	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+132	hunspell	eliminated	math	2610.00228	math.CV	abstract	47	extremal	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+133	hunspell	eliminated	math	2610.00345	math.OC	abstract	144	nonsmooth	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+134	hunspell	eliminated	math	2610.00378	math.AG	abstract	75	biholomorphic	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+135	hunspell	eliminated	math	2610.01065	math.CO	title	0	Hadamard	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+136	hunspell	eliminated	math	2610.01087	math.MG	title	3	homological	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+137	hunspell	eliminated	math	2610.01122	math.GT	abstract	18	categorification	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+138	hunspell	eliminated	math	2610.01483	math.CT	abstract	102	cardinality	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+139	hunspell	eliminated	math	2610.01608	math.DG	title	4	Solitons	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+140	hunspell	eliminated	math	2610.01809	math.NA	abstract	44	semidefinite	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+141	hunspell	eliminated	math	2610.02061	math.AG	abstract	73	Yau	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+142	hunspell	eliminated	math	2610.02077	math.AP	abstract	36	Brenier	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+143	hunspell	eliminated	math	2610.02128	math.ST	abstract	23	Ising	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+144	hunspell	eliminated	math	2610.02264	math.CO	abstract	35	posets	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+145	hunspell	eliminated	math	2610.02348	math.NT	abstract	12	semigroups	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+146	hunspell	eliminated	math	2610.02484	math.FA	abstract	114	Fock	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+147	hunspell	eliminated	math	2610.02485	math.OC	abstract	134	Riccati	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+148	hunspell	eliminated	math	2610.02689	math.AG	abstract	8	Noether	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+149	hunspell	eliminated	math	2610.02743	math.NT	abstract	83	Nahm	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+150	hunspell	eliminated	math	2610.02809	math.PR	abstract	1	Beardwood	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+151	hunspell	eliminated	math	2610.02870	math.FA	title	0	Azumaya	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+152	hunspell	eliminated	math	2610.03337	math.CO	abstract	31	Turán	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+153	hunspell	eliminated	math	2610.03354	math.RT	abstract	36	gradings	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+154	hunspell	eliminated	math	2610.03409	math.DG	abstract	6	Simons	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+155	hunspell	eliminated	math	2610.03903	math.DS	abstract	36	cocycle	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+156	hunspell	eliminated	math	2610.04086	math.OC	title	8	Willems	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+157	hunspell	eliminated	math	2610.04103	math.GT	abstract	93	invariance	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+158	hunspell	eliminated	math	2610.04186	math.OC	abstract	24	multiset	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+159	hunspell	eliminated	math	2610.04428	math.DG	abstract	46	inhomogeneous	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+160	hunspell	eliminated	math	2610.04623	math.AG	title	4	Bogomolov	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+161	hunspell	eliminated	math	2610.05181	math.DG	abstract	1	Schwarz	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+162	hunspell	eliminated	math	2610.05204	math.DG	abstract	20	geodesically	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+163	hunspell	eliminated	math	2610.05224	math.GR	title	3	Kac	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+164	hunspell	eliminated	math	2610.05498	math.PR	abstract	178	Arnoldi	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+165	hunspell	eliminated	math	2610.05506	math.DG	abstract	89	laminations	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+166	hunspell	eliminated	math	2610.05754	math.AP	abstract	88	Liouville	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+167	hunspell	eliminated	math	2610.05884	math.AC	abstract	49	noetherian	6040	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+168	hunspell	eliminated	math	2610.05965	math.AP	title	20	Waals	6040	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+169	hunspell	eliminated	stat	2610.00420	stat.ML	abstract	89	invariance	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+170	hunspell	eliminated	stat	2610.00766	stat.ME	abstract	25	autocovariance	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+171	hunspell	eliminated	stat	2610.00884	stat.AP	abstract	64	priori	377	12	technical_term	Valid Latin phrase a priori used in statistical writing.
+172	hunspell	eliminated	stat	2610.00933	stat.ME	abstract	81	quantile	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+173	hunspell	eliminated	stat	2610.01034	stat.ML	abstract	156	pretrained	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+174	hunspell	eliminated	stat	2610.02538	stat.ML	abstract	96	invariance	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+175	hunspell	eliminated	stat	2610.03101	stat.ML	abstract	44	nonidentifiability	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+176	hunspell	eliminated	stat	2610.03846	stat.ML	abstract	80	invertibility	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+177	hunspell	eliminated	stat	2610.04640	stat.ML	title	0	Hypergraph	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+178	hunspell	eliminated	stat	2610.05595	stat.ML	abstract	32	Ornstein	377	12	technical_name	Valid named mathematical object, result, technique or established technical expression.
+179	hunspell	eliminated	stat	2610.05684	stat.ML	abstract	45	interpolants	377	12	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+180	hunspell	eliminated	stat	2610.05869	stat.ML	abstract	79	Polyak	377	12	technical_name	Valid named mathematical object, result, technique or established technical expression.
+181	hunspell	remaining	econ	2610.00784	econ.TH	abstract	5	Fudenberg	88	8	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+182	hunspell	remaining	econ	2610.01465	econ.EM	title	1	modelling	88	8	english_variant	Recognizable British English spelling; benchmark uses US English.
+183	hunspell	remaining	econ	2610.01935	econ.EM	abstract	63	DML	88	8	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+184	hunspell	remaining	econ	2610.03895	econ.EM	title	20	MCMC	88	8	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+185	hunspell	remaining	econ	2610.04015	econ.TH	abstract	85	STTC	88	8	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+186	hunspell	remaining	econ	2610.04217	econ.EM	abstract	33	iid	88	8	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+187	hunspell	remaining	econ	2610.04982	econ.EM	abstract	146	SVARs	88	8	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+188	hunspell	remaining	econ	2610.05251	econ.GN	title	15	Esports	88	8	nonmath_or_general	Valid nonmathematical domain word (e-sports).
+189	hunspell	remaining	math	2610.00016	math.GN	abstract	85	Ret	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+190	hunspell	remaining	math	2610.00362	math.AC	abstract	130	FFRT	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+191	hunspell	remaining	math	2610.00379	math.NT	abstract	2	Logachev	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+192	hunspell	remaining	math	2610.00409	math.GT	abstract	48	Luttinger	2195	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+193	hunspell	remaining	math	2610.00652	math.AP	abstract	9	multipolar	2195	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+194	hunspell	remaining	math	2610.00843	math.NT	abstract	7	Moreira	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+195	hunspell	remaining	math	2610.00856	math.NT	abstract	31	Cassaigne	2195	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+196	hunspell	remaining	math	2610.01109	math.AP	abstract	186	anticuspon	2195	40	technical_term	Specialized vocabulary in the observed mathematical context; human reviewer classified the occurrence as technical. Independent eligibility not established.
+197	hunspell	remaining	math	2610.01503	math.OC	abstract	130	QCQP	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+198	hunspell	remaining	math	2610.01546	math.OC	abstract	128	MPAX	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+199	hunspell	remaining	math	2610.01700	math.NA	abstract	31	advected	2195	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+200	hunspell	remaining	math	2610.01837	math.NT	abstract	150	Templier	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+201	hunspell	remaining	math	2610.02007	math.NA	abstract	4	Tamanini	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+202	hunspell	remaining	math	2610.02008	math.PR	abstract	60	Kikuchi	2195	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+203	hunspell	remaining	math	2610.02226	math.OC	abstract	0	Helmke	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+204	hunspell	remaining	math	2610.02244	math.AT	abstract	2	Kreck	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+205	hunspell	remaining	math	2610.02282	math.PR	abstract	28	CLT	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+206	hunspell	remaining	math	2610.02698	math.HO	abstract	108	MSDI	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+207	hunspell	remaining	math	2610.02807	math.AG	abstract	135	Katzarkov	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+208	hunspell	remaining	math	2610.02852	math.RA	abstract	10	Zinbiel	2195	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+209	hunspell	remaining	math	2610.03229	math.DS	abstract	2	Bullo	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+210	hunspell	remaining	math	2610.03242	math.OC	title	1	Kleinman	2195	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+211	hunspell	remaining	math	2610.03323	math.CO	abstract	44	Postle	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+212	hunspell	remaining	math	2610.03750	math.CO	abstract	63	centred	2195	40	english_variant	Recognizable British English spelling; benchmark uses US English.
+213	hunspell	remaining	math	2610.03750	math.CO	abstract	87	Meka	2195	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+214	hunspell	remaining	math	2610.03754	math.GM	abstract	21	Gielis	2195	40	technical_name	Valid named mathematical object, result, technique or established technical expression.
+215	hunspell	remaining	math	2610.03783	math.GM	abstract	166	KANs	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+216	hunspell	remaining	math	2610.03919	math.LO	abstract	72	Atserias	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+217	hunspell	remaining	math	2610.04876	math.CO	abstract	30	Penttila	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+218	hunspell	remaining	math	2610.04972	math.CO	abstract	11	Angew	2195	40	notation_or_parser	Abbreviated German journal title (Angew. Math.).
+219	hunspell	remaining	math	2610.05072	math.OC	abstract	44	MCR	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+220	hunspell	remaining	math	2610.05092	math.CA	title	1	BMO	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+221	hunspell	remaining	math	2610.05110	math.NA	abstract	74	GMAC	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+222	hunspell	remaining	math	2610.05404	math.CA	abstract	72	arXiv	2195	40	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+223	hunspell	remaining	math	2610.05498	math.PR	abstract	18	pseudovariance	2195	40	technical_term	Recognizable technical vocabulary in the observed context; eligibility is not established by this sample alone.
+224	hunspell	remaining	math	2610.05499	math.AP	title	3	Maz	2195	40	notation_or_parser	Tokenizer splits the surname Maz'ya in Maz'ya–Shaposhnikova.
+225	hunspell	remaining	math	2610.05506	math.DG	abstract	130	Bonsante	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+226	hunspell	remaining	math	2610.05759	math.FA	abstract	18	behaviour	2195	40	english_variant	Recognizable British English spelling; benchmark uses US English.
+227	hunspell	remaining	math	2610.05838	math.CO	abstract	75	Munaro	2195	40	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+228	hunspell	remaining	math	2610.05988	math.QA	abstract	56	Yangian	2195	40	technical_term	Valid term Yangian (named algebra); capitalized technical word.
+229	hunspell	remaining	stat	2610.00060	stat.AP	abstract	25	modelling	480	12	english_variant	Recognizable British English spelling; benchmark uses US English.
+230	hunspell	remaining	stat	2610.00431	stat.ML	abstract	59	ChainLoRA	480	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+231	hunspell	remaining	stat	2610.00431	stat.ML	abstract	99	SVD	480	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+232	hunspell	remaining	stat	2610.00498	stat.ME	abstract	72	ALS	480	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+233	hunspell	remaining	stat	2610.00535	stat.ML	abstract	127	ARD	480	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+234	hunspell	remaining	stat	2610.00711	stat.ME	title	24	Kopp	480	12	author_name	Surname used in attribution or citation, not a standalone technical term in this occurrence.
+235	hunspell	remaining	stat	2610.03006	stat.ME	abstract	42	characterise	480	12	english_variant	Recognizable British English spelling; benchmark uses US English.
+236	hunspell	remaining	stat	2610.03465	stat.ML	title	5	Generalisation	480	12	english_variant	Recognizable British English spelling; benchmark uses US English.
+237	hunspell	remaining	stat	2610.04039	stat.ML	abstract	111	AWQ	480	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+238	hunspell	remaining	stat	2610.04390	stat.ML	abstract	152	SDE	480	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+239	hunspell	remaining	stat	2610.04773	stat.ME	abstract	47	SDE	480	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.
+240	hunspell	remaining	stat	2610.05618	stat.ME	abstract	67	ACLE	480	12	acronym_or_identifier	Acronym, abbreviation, model name, or identifier rather than a standalone word.

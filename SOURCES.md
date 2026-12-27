@@ -6,7 +6,7 @@ The dictionary draws on 180,306 records grouped into 174,368 works. Thanks to th
 
 Look up a spelling in [terms.tsv](terms.tsv). Each row records the spelling, Hunspell possessive rule, evidence category, work count, supporting form where applicable, approximate subject and up to three references. A name also has an example expression. Words with spelling warnings appear separately in [warnings.tsv](warnings.tsv).
 
-For example, the first reference for *monotonicity* is p000468/abstract. Find p000468 in [evidence/papers.tsv](evidence/papers.tsv) and follow its URL to the paper. The suffix indicates which part of the record contained the word. The table links 25,255 sample occurrences to 20,388 records. Some URLs point to an issue or conference program when an individual landing page was unavailable.
+For example, the first reference for *monotonicity* is p000468/abstract. Find p000468 in [evidence/papers.tsv](evidence/papers.tsv) and follow its URL to the paper. The suffix indicates which part of the record contained the word. The evidence table links 25,250 sample citations to the original corpus; the paper table retains 20,390 records, including historical citations. Some URLs point to an issue or conference program when an individual landing page was unavailable.
 
 The source codes in the paper table have the following meanings.
 
@@ -34,6 +34,29 @@ The initial vocabulary was generated from the academic sample and frozen before 
 
 Selection and verification used automated tools and AI-assisted editorial review. The checks can miss technical uses and admit false positives. [build.py](build.py) reproduces the dictionary from the screened tables and validates their internal consistency. Repeating the mining and editorial decisions would also require the original source access and judgments.
 
+## Targeted corpus recheck
+
+Following the v1.0.0 collision audit, we rescanned the cached tokenized
+records of all 180,306 original records (174,368 work groups) for
+`digram`, `nome`, `simples`, `subjet` and `subjets`. The
+[summary](evidence/corpus-recheck.tsv) preserves the former counts and
+citations; [the work-level review](evidence/corpus-recheck-works.tsv)
+identifies every matched work group, the original source, and the
+editorial judgment. No original paper text is redistributed. All
+replacement references are from the frozen sample; no supplemental works
+were added. The count in the evidence table for these terms is the count
+of eligible works after this targeted contextual review. The regular
+inflection rule applies to `subjets`, supported by `subjet`.
+`digram` is a legitimate term in other contexts, but its eight original
+matches appear to be errors for `diagram`, so it is excluded for now.
+
+The case-insensitive keyboard frequency counts remain the historical
+raw counts, which include out-of-scope usages and misspellings; both
+sides of a collision still use the same corpus and counting method.
+We have not rescanned the entire vocabulary for contextual errors.
+Future external evidence can inform a separately defined, systematic
+corpus expansion rather than ad hoc exceptions to this edition.
+
 ## Warnings for plausible typos
 
 The English baseline comprises 6,833 lowercase words accepted by US English and used in at least two of [124 sampled papers](evidence/prose-sample.tsv). For each word, the builder tries a deletion, a repeated key, an adjacent transposition or a nearby-key substitution. The US QWERTY model offsets rows by 0, 0.25 and 0.75 key widths. Neighboring keys have squared distance at most 1.6. Deletions are tested only for words longer than three letters.
@@ -44,12 +67,12 @@ A technical spelling gets /W if any pair reaches a ratio of 500 or greater, calc
 
 The same warning set supplies CSpell’s `flagWords` for Standard and determines which words to omit from the Standard plain-text list. The Permissive CSpell profile reads the complete `words.txt` list. Standard imports that profile and adds the warnings.
 
-In 385,754 simulated lowercase edits, Permissive accepted 76 pairs that US English flagged. Standard accepted 61. The 12 warning words cover 15 pairs because *ket* can arise from four different source words. The [full table](evidence/keyboard-pairs.tsv) distinguishes pairs that trigger a warning from others caught by the same flag. These unweighted simulations illustrate the trade-off. Actual typing errors depend on the writer and keyboard.
+In 385,754 simulated lowercase edits, Permissive accepts 75 pairs that US English flags. Standard accepts 60. (v1.0.0 accepted 76 and 61, respectively; removing digram eliminates one pair.) The 12 warning words cover 15 pairs because *ket* can arise from four different source words. The [full table](evidence/keyboard-pairs.tsv) distinguishes pairs that trigger a warning from others caught by the same flag. These unweighted simulations illustrate the trade-off. Actual typing errors depend on the writer and keyboard.
 
 ## LTeX+ phrases
 
 The [15 phrase exceptions](evidence/ltex-phrases.tsv) show specific uses of the 12 warning spellings. Each row links to a paper illustrating the expression. For example, see [Bertram](https://arxiv.org/html/2501.04412v2) for *nimber addition* and *nimber multiplication*. The exceptions add no new standalone spellings. We omitted *nimber theory* because it could hide a typo for *number theory*.
 
-Standard adds these expressions to [the 8,710-word list](words-standard.txt). Contextual removes the 2,150 standalone names and uses their examples in [terms.tsv](terms.tsv). The examples give 1,990 distinct expressions. Including variants with straight or curly apostrophes and replacing en dashes with single or double hyphens yields 3,504 distinct strings. This leaves 6,560 individual words and 3,519 phrases. No new plural or possessive forms are inferred.
+Standard adds these expressions to [the 8,709-word list](words-standard.txt). Contextual removes the 2,150 standalone names and uses their examples in [terms.tsv](terms.tsv). The examples give 1,990 distinct expressions. Including variants with straight or curly apostrophes and replacing en dashes with single or double hyphens yields 3,504 distinct strings. This leaves 6,559 individual words and 3,519 phrases. No new plural or possessive forms are inferred.
 
 The paper threshold applies to the original spelling. The exact expressions illustrate usage and need not each occur in three papers. The [LTeX+ guide](ltex/README.md) describes how other dictionaries and punctuation can affect the result.

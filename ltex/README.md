@@ -6,9 +6,9 @@ Use [LTeX+](https://ltex-plus.github.io/ltex-plus/) with [language server 19.0.0
 
 | Download | What the file adds |
 |---|---|
-| [Standard](https://raw.githubusercontent.com/iyerkri/math-terms-dictionary/main/ltex/standard.txt) | 8,710 standalone spellings and 15 phrases containing easily mistyped words. Start here for general use. |
-| [Contextual](https://raw.githubusercontent.com/iyerkri/math-terms-dictionary/main/ltex/contextual.txt) | 6,560 standalone spellings, the same 15 phrases and 3,504 expressions and punctuation variants for names. |
-| [Permissive](https://raw.githubusercontent.com/iyerkri/math-terms-dictionary/main/words.txt) | All 8,722 standalone spellings, including the 12 that can mask common typos. |
+| [Standard](https://raw.githubusercontent.com/iyerkri/math-terms-dictionary/main/ltex/standard.txt) | 8,709 standalone spellings and 15 phrases containing easily mistyped words. Start here for general use. |
+| [Contextual](https://raw.githubusercontent.com/iyerkri/math-terms-dictionary/main/ltex/contextual.txt) | 6,559 standalone spellings, the same 15 phrases and 3,504 expressions and punctuation variants for names. |
+| [Permissive](https://raw.githubusercontent.com/iyerkri/math-terms-dictionary/main/words.txt) | All 8,721 standalone spellings, including the 12 that can mask common typos. |
 
 Standard and Contextual accept *nimber addition* while leaving *the nimber of servers* for the spell checker. Contextual also lists *Vickrey auction* without adding *Vickrey* on its own. This can leave valid uses like *Vickrey auctions* underlined. See the [selection rules and evidence](../SOURCES.md#ltex-phrases).
 

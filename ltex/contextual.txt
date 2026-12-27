@@ -2498,7 +2498,6 @@ diffusions
 diffusively
 digon
 digons
-digram
 digraphical
 digroup
 digroups

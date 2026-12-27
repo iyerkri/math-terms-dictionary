@@ -1,0 +1,40 @@
+word	paper_id	work_group	section	source	url	eligible	reason
+digram	p008003	p008003	abstract	A	https://arxiv.org/abs/1809.10115v1	no	Typo for diagram (Dynkin diagram).
+digram	p173054	p011768	body	F	https://arxiv.org/abs/1811.10059	no	Typo for diagram (Moore diagram).
+digram	p173505	p020345	body	F	https://arxiv.org/abs/1903.07030	no	Typo for diagram (commutative square diagram).
+digram	p177834	p058523	body	F	https://arxiv.org/abs/2011.11697	no	Typo for diagram (Heegaard diagram).
+digram	p170738	p170738	body	F	https://arxiv.org/abs/1604.08863	no	Typo for diagram (bifurcation diagram).
+digram	p171203	p171203	body	F	https://arxiv.org/abs/1702.01867	no	Typo for diagram (commutative diagram).
+digram	p172290	p172290	body	F	https://arxiv.org/abs/1804.07832	no	Typo for diagram (planar string diagram).
+digram	p176769	p176769	body	F	https://arxiv.org/abs/2009.12714	no	Typo for diagram (figure or efficiency plot).
+nome	p017131	p017131	abstract	A	https://arxiv.org/abs/1810.07478v1	yes	Elliptic or theta-function nome.
+nome	p174951	p174951	body	F	https://arxiv.org/abs/2001.00476	no	Portuguese word for name, not mathematical usage.
+nome	p176464	p176464	body	F	https://arxiv.org/abs/2008.04177	yes	Elliptic or theta-function nome.
+nome	p178700	p178700	body	F	https://arxiv.org/abs/2012.05664	yes	Elliptic or theta-function nome.
+simples	p001622	p001622	title	A	https://arxiv.org/abs/1812.07551v1	no	French title; not English technical usage.
+simples	p173064	p013958	body	F	https://arxiv.org/abs/1811.11413	yes	Shorthand for simple mathematical objects or modules.
+simples	p172880	p014912	body	F	https://arxiv.org/abs/1810.06076	yes	Shorthand for simple mathematical objects or modules.
+simples	p043209	p043209	abstract	A	https://arxiv.org/abs/2005.05243v1	yes	Shorthand for simple mathematical objects or modules.
+simples	p061288	p061288	abstract	A	https://arxiv.org/abs/2012.07343v1	no	Apparent error for simplest (cohomology classes).
+simples	p070384	p070384	abstract	A	https://arxiv.org/abs/2109.09565v1	yes	Shorthand for simple mathematical objects or modules.
+simples	p085877	p085877	abstract	A	https://arxiv.org/abs/2205.11552v2	yes	Shorthand for simple mathematical objects or modules.
+simples	p085963	p085963	title	A	https://arxiv.org/abs/2205.11883v2	yes	Shorthand for simple mathematical objects or modules.
+simples	p104720	p104720	abstract	A	https://arxiv.org/abs/2309.02522v1	yes	Shorthand for simple mathematical objects or modules.
+simples	p105164	p105164	abstract	A	https://arxiv.org/abs/2310.02833v2	yes	Shorthand for simple mathematical objects or modules.
+simples	p107238	p107238	abstract	A	https://arxiv.org/abs/2310.06172v2	yes	Shorthand for simple mathematical objects or modules.
+simples	p120913	p120913	abstract	A	https://arxiv.org/abs/2409.12802v1	yes	Shorthand for simple mathematical objects or modules.
+simples	p173530	p173530	body	F	https://arxiv.org/abs/1903.09892	no	Apparent error for simplest (normal form).
+simples	p173885	p173885	body	F	https://arxiv.org/abs/1906.06824	yes	Shorthand for simple mathematical objects or modules.
+simples	p174151	p174151	body	F	https://arxiv.org/abs/1908.02245	yes	Shorthand for simple mathematical objects or modules.
+simples	p174751	p174751	body	F	https://arxiv.org/abs/1911.09024	yes	Shorthand for simple mathematical objects or modules.
+simples	p175310	p175310	body	F	https://arxiv.org/abs/2002.12271	no	Apparent error for samples (data set).
+simples	p177297	p177297	body	F	https://arxiv.org/abs/2011.05949	no	Apparent error for simple or simplest (examples).
+simples	p179645	p179645	body	F	https://arxiv.org/abs/2012.15459	no	Apparent error for simple or simplest (version).
+subjet	p177334	p057127	body	F	https://arxiv.org/abs/2011.06362	yes	Mathematical viscosity-solution subjet.
+subjet	p172331	p172331	body	F	https://arxiv.org/abs/1805.01223	yes	Mathematical viscosity-solution subjet.
+subjet	p174056	p174056	body	F	https://arxiv.org/abs/1907.08354	no	Particle-physics use, not the selected mathematical sense.
+subjet	p174279	p174279	body	F	https://arxiv.org/abs/1909.01121	yes	Mathematical viscosity-solution subjet.
+subjet	p178970	p178970	body	F	https://arxiv.org/abs/2012.08526	no	Particle-physics use, not the selected mathematical sense.
+subjets	p172331	p172331	body	F	https://arxiv.org/abs/1805.01223	yes	Mathematical viscosity-solution subjets.
+subjets	p174056	p174056	body	F	https://arxiv.org/abs/1907.08354	no	Particle-physics use, not the selected mathematical sense.
+subjets	p178970	p178970	body	F	https://arxiv.org/abs/2012.08526	no	Particle-physics use, not the selected mathematical sense.

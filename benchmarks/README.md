@@ -1,6 +1,6 @@
 # Measuring dictionary coverage
 
-The paper benchmark estimates how many spelling warnings a writer might see. The word-list comparison measures how much vocabulary the supplement adds to CSpell. Neither test labels warnings as correct or incorrect.
+The paper benchmark estimates how many spelling warnings a writer might see. The word-list comparison measures how much vocabulary the supplement adds to CSpell. Neither automated coverage test labels warnings as correct or incorrect. The [v1.0.0 warning audit](audit-v1.0.0/README.md) supplements this with a stratified, context-reviewed sample of warnings and an experimental collision test, updated after the frozen-corpus evidence corrections. The revised dictionary reproduces the same warning counts and sampled warning identities.
 
 ## Titles and abstracts
 
@@ -24,7 +24,7 @@ Adding Standard reduced warnings in 1,173 of 1,350 papers with Hunspell and 1,01
 
 ## Standard word list
 
-On [the 8,710 standalone Standard spellings](../words-standard.txt), CSpell en-US flagged 8,025. Enabling the scientific package reduced this to 7,247 (83.2% of the list). Adding Standard cleared the remaining 7,247. These spellings were selected for a dictionary supplement, so this comparison cannot estimate how frequently they occur in other writing.
+On [the 8,709 standalone Standard spellings](../words-standard.txt), CSpell en-US flagged 8,024. Enabling the scientific package reduced this to 7,246 (83.2% of the list). Adding Standard cleared the remaining 7,246. These spellings were selected for a dictionary supplement, so this comparison cannot estimate how frequently they occur in other writing.
 
 All configurations in both tests flagged the three separate controls *monotonicitty*, *submodularitty* and *autoencodder*. We excluded them from the counts. Three examples cannot establish a typo detection rate. For a broader test of mistakes the dictionary could hide, see the [keyboard simulation](../SOURCES.md#warnings-for-plausible-typos).
 

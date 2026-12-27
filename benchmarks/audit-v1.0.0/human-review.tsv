@@ -1,0 +1,11 @@
+sample_id	token	initial_label	human_decision	final_label	resolution
+017	Schramm	author_name	author_name	author_name	agreed
+063	exlusively	typo	typo	typo	agreed
+067	counterfactuals	technical_term	technical_term	technical_term	agreed
+068	covariates	technical_term	technical_term	technical_term	agreed
+094	liminf	notation_or_parser	uncertain	notation_or_parser	deferred category judgment; retain notation label
+115	Indecisions	nonmath_or_general	technical_term	technical_term	reclassified
+188	Esports	nonmath_or_general	nonmath_or_general	nonmath_or_general	agreed
+196	anticuspon	uncertain	technical_term	technical_term	reclassified
+218	Angew	notation_or_parser	notation_or_parser	notation_or_parser	agreed
+224	Maz	notation_or_parser	notation_or_parser	notation_or_parser	agreed

@@ -1979,7 +1979,6 @@ diffusions	plain	direct	503		Probability		p000051/title	p000378/title	p002927/ti
 diffusively	plain	direct	32		Probability		p005758/title	p047191/title	p015740/abstract
 digon	plain	direct	10		Combinatorics & CS		p089184/abstract	p115014/abstract	p151365/abstract
 digons	plain	direct	8		Combinatorics & CS		p115014/title	p086083/abstract	p105063/abstract
-digram	plain	direct	8		Other / inferred		p008003/abstract	p171203/body	p172290/body
 digraphical	plain	direct	7		Combinatorics & CS		p041573/title	p108238/title	p009265/abstract
 digroup	plain	regular	1	digroups	Other mathematics		p027464/abstract		
 digroups	plain	direct	3		Other mathematics		p026888/title	p091384/abstract	p106298/abstract
@@ -4736,7 +4735,7 @@ nodewise	plain	direct	7		Machine learning		p015015/abstract	p030260/abstract	p05
 nodoids	plain	direct	3		Other mathematics		p062832/abstract	p068168/abstract	p105455/abstract
 Noether	P	technical	57		Other / inferred	Noether theorem	p004926/title	p017400/title	p041137/title
 noetherian	plain	direct	667		Other mathematics		p000010/abstract	p000744/abstract	p001078/abstract
-nome	plain	direct	4		Other / inferred		p017131/abstract	p174951/body	p176464/body
+nome	plain	direct	3		Other mathematics		p017131/abstract	p176464/body	p178700/body
 nominals	plain	direct	23		Other / inferred		p028994/abstract	p037297/abstract	p054285/abstract
 Nomizu	P	technical	21		Other / inferred	Kulkarni–Nomizu product	p089289/abstract	p113081/abstract	p169646/body
 nonabelian	plain	direct	203		Other mathematics		p000690/title	p001247/title	p001252/title
@@ -6930,7 +6929,7 @@ Silvestre	P	technical	28		Analysis & applied math	Caffarelli–Silvestre extensi
 similitudes	plain	direct	22		Other mathematics		p022018/abstract	p032588/abstract	p045506/abstract
 Simonovits	P	technical	20		Combinatorics & CS	Erdős–Simonovits theorem	p101751/title	p118096/title	p135800/title
 Simons	P	technical	90		Other mathematics	Chern–Simons theory	p002579/title	p009567/title	p017339/title
-simples	plain	direct	19		Other mathematics		p001622/title	p085963/title	p043209/abstract
+simples	plain	direct	13		Other mathematics		p085963/title	p043209/abstract	p070384/abstract
 simplexes	plain	direct	55		Other / inferred		p005699/title	p003285/abstract	p014524/abstract
 simplices	plain	direct	396		Other mathematics		p001175/title	p001430/abstract	p001605/abstract
 simplicial	plain	direct	1129		Other mathematics		p000000/abstract	p000050/abstract	p000086/abstract
@@ -7356,8 +7355,8 @@ subinstances	plain	direct	8		Combinatorics & CS		p028157/abstract	p171021/body	p
 subinterval	plain	direct	123		Other / inferred		p001190/abstract	p006237/abstract	p008164/abstract
 subintervals	plain	direct	133		Other / inferred		p007582/abstract	p008214/abstract	p010048/abstract
 subinvariant	plain	direct	4		Probability		p144156/title	p148350/title	p096227/abstract
-subjet	plain	direct	5		Other / inferred		p172331/body	p177334/body	p174056/body
-subjets	plain	direct	3		Other / inferred		p172331/body	p174056/body	p178970/body
+subjet	plain	direct	3		Analysis & applied math		p172331/body	p174279/body	p177334/body
+subjets	plain	regular	1	subjet	Analysis & applied math		p172331/body		
 subkernel	plain	regular	2	subkernels	Analysis & applied math		p149028/abstract	p175638/body	
 subkernels	plain	direct	3		Analysis & applied math		p014099/title	p149028/title	p175638/body
 sublanguage	plain	direct	9		Other / inferred		p168073/body	p170852/body	p170853/body

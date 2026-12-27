@@ -2,7 +2,7 @@
 
 A [GitHub issue](https://github.com/iyerkri/math-terms-dictionary/issues) is enough to suggest a change.
 
-- For an addition, give the exact spelling, a short example and links to independent papers. For a name, identify the technical expression in each paper. An author credit alone does not qualify.
+- For a proposed addition, give the exact spelling, a short example and links to independent papers. For this edition, eligibility is evaluated using the frozen screening corpus; outside works can inform future systematic corpus expansion, but do not by themselves qualify a spelling for inclusion. For a name, identify the technical expression in each paper. An author credit alone does not qualify.
 - For a regular inflection, identify the supporting spelling. One paper must use the proposed form and at least three must use its supporting form. Avoid chains of exceptions.
 - For a typo that slips through, give both words and the dictionary profile. Check whether the English dictionary already accepts the typo.
 - Use freely shareable examples. Omit unpublished manuscripts, personal word lists and copied passages.
@@ -15,12 +15,15 @@ From the repository root, run the following. Python 3.9 or newer is sufficient f
 python3 build.py
 python3 build.py --out rebuilt
 python3 tests/check-profiles.py
+python3 tests/check-collision-trial.py
 sh tests/check-jinx.sh
 python3 tests/check-cspell.py
 python3 tests/check-ltex.py
 ~~~
 
 The first command checks the evidence and compares the generated files with the checked-in files byte for byte. The second creates a new directory and refuses to overwrite one that already exists. The profile test needs Hunspell and en_US. The optional Jinx test uses a temporary Emacs configuration, Enchant with the Hunspell provider and an installed Jinx package. Set JINX_DIR to the package directory if discovery fails. The test checks both profiles, possessives, typo controls and a project-local exception.
+
+The collision trial checks five candidate warning spellings in a temporary Hunspell dictionary and verifies that the evidence-based removal of digram is effective with the reference English dictionary. It does not change the published warning policy. See the [warning audit](benchmarks/audit-v1.0.0/README.md).
 
 The optional CSpell test requires the `cspell` CLI on your PATH. It imports the supplied profiles from a temporary project, checks every spelling and name possessive, and verifies the plain-text lists and local exceptions. It has been tested with CSpell 10.7.0.
 
@@ -35,7 +38,7 @@ To change an LTeX+ warning exception, edit [evidence/ltex-phrases.tsv](evidence/
 3. Generate a new output directory with **python3 build.py --out rebuilt**. Inspect its files before replacing the corresponding files in the repository. The outputs are both Hunspell pairs, both JSON files in `cspell/`, both word lists in `ltex/`, `words.txt`, `words-standard.txt`, `warnings.tsv` and `evidence/keyboard-pairs.tsv`.
 4. Run the validation commands again, choosing a fresh output directory or skipping the second command. Include the evidence and regenerated outputs together.
 
-The build checks recorded counts, reference groups, spelling flags and the keyboard rule. The contributor and reviewer check technical meaning and grammar.
+For targeted corpus corrections, preserve the old evidence and document the reviewed work groups, as in [the corpus recheck](evidence/corpus-recheck.tsv). Keep eligible technical-use counts distinct from the historical case-insensitive keyboard counts. The build checks recorded counts, reference groups, spelling flags and the keyboard rule. The contributor and reviewer check technical meaning and grammar.
 
 Please submit only work you have the right to contribute. Contributions follow the [project licensing terms](LICENSE.md), with CC BY 4.0 for the data and MIT for the code and documentation.
 

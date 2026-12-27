@@ -1,0 +1,7 @@
+ordinary_word	technical_word	technical_use_synthetic	ordinary_use_synthetic	mutated_use_synthetic
+boundaries	boundaried	A boundaried graph has designated boundary vertices.	The boundaries of the regions do not intersect.	The boundaried of the regions do not intersect.
+none	nome	The elliptic nome determines the theta-function expansion.	None of the constraints is binding.	Nome of the constraints is binding.
+conformal	coformal	The rational homotopy type is coformal.	We use a conformal map to the disk.	We use a coformal map to the disk.
+subjects	subjets	The proof uses second-order subjets and superjets.	The experiment involved twenty subjects.	The experiment involved twenty subjets.
+minus	monus	Monus is truncated subtraction on the natural numbers.	The result is five minus two.	The result is five monus two.
+home	nome	The elliptic nome determines the theta-function expansion.	The machine connects to the home directory.	The machine connects to the nome directory.
